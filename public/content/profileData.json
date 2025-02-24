@@ -1,0 +1,2012 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "pan",
+    "displayName": "Pan Cao",
+    "profession": "Designer, former Radiologist.",
+    "location": "Shanghai, China",
+    "pronouns": null,
+    "byline": "Designer, former Radiologist. in Shanghai, China",
+    "website": "panpan.works",
+    "websiteURL": "http://panpan.works",
+    "about": "Designer, former radiologist.",
+    "status": {
+      "text": null,
+      "emoji": null,
+      "timestamp": null
+    },
+    "sectionOrder": null
+  },
+  "projects": [
+    {
+      "id": "KMOLtzPnUXwMHEPXfdtu",
+      "year": "Ongoing",
+      "heading": "Podcast Player iOS Widgets at XYZ",
+      "url": "https://apps.apple.com/us/app/%E5%B0%8F%E5%AE%87%E5%AE%99-%E4%B8%80%E8%B5%B7%E5%90%AC%E6%92%AD%E5%AE%A2/id1488894313?l=zh-Hans-CN",
+      "collaborators": [],
+      "description": "Two Interactive Widgets.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1587,
+          "height": 2268,
+          "url": "/content/media/Podcast-Player-iOS-Widgets-at-XYZ-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1587,
+          "height": 2268,
+          "url": "/content/media/Podcast-Player-iOS-Widgets-at-XYZ-2.png"
+        }
+      ],
+      "type": "project",
+      "title": "Podcast Player iOS Widgets",
+      "company": "XYZ"
+    },
+    {
+      "id": "PysCF6bOPHj8317NsnRw",
+      "year": "Ongoing",
+      "heading": "Xiaoyuzhou Podcast App at Zhuiguang",
+      "url": "http://xiaoyuzhoufm.com",
+      "collaborators": [],
+      "description": "Top Podcast App designed for Chinese podcasts and listeners.",
+      "attachments": [
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-1.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-2.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-3.mp4"
+        },
+        {
+          "type": "image",
+          "width": 3060,
+          "height": 2162,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-4.png"
+        },
+        {
+          "type": "image",
+          "width": 4026,
+          "height": 2162,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-5.png"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-6.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-7.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-8.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1080,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-9.mp4"
+        },
+        {
+          "type": "image",
+          "width": 1770,
+          "height": 2162,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-10.png"
+        },
+        {
+          "type": "image",
+          "width": 3060,
+          "height": 2162,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-11.png"
+        },
+        {
+          "type": "image",
+          "width": 2958,
+          "height": 2164,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-12.png"
+        }
+      ],
+      "type": "project",
+      "title": "Xiaoyuzhou Podcast App",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "gGJqQxpxvKMaPO7yX5Ks",
+      "year": "Ongoing",
+      "heading": "Podcaster Platform at Zhuiguang",
+      "url": "http://podcaster.xiaoyuzhoufm.com",
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-2.png"
+        },
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-3.png"
+        },
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-4.png"
+        },
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-5.png"
+        },
+        {
+          "type": "image",
+          "width": 2861,
+          "height": 1810,
+          "url": "/content/media/Podcaster-Platform-at-Zhuiguang-6.png"
+        }
+      ],
+      "type": "project",
+      "title": "Podcaster Platform",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "PDOV889jDlzuZM5VEM4d",
+      "year": "Ongoing",
+      "heading": "Podcast Studio at Zhuiguang",
+      "url": "http://studio.xiaoyuzhoufm.com",
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2567,
+          "height": 1565,
+          "url": "/content/media/Podcast-Studio-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "image",
+          "width": 2567,
+          "height": 1565,
+          "url": "/content/media/Podcast-Studio-at-Zhuiguang-2.png"
+        },
+        {
+          "type": "image",
+          "width": 2567,
+          "height": 1565,
+          "url": "/content/media/Podcast-Studio-at-Zhuiguang-3.png"
+        },
+        {
+          "type": "image",
+          "width": 2567,
+          "height": 1565,
+          "url": "/content/media/Podcast-Studio-at-Zhuiguang-4.png"
+        }
+      ],
+      "type": "project",
+      "title": "Podcast Studio",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "Yv3WTNjczY7KlwBBu4Xa",
+      "year": "2023",
+      "heading": "Xiaoyuzhou Podcast App 2023 New Year Gift at Zhuiguang",
+      "url": "https://www.behance.net/gallery/160656787/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift?tracking_source=search_projects%7Cxiaoyuzhou",
+      "collaborators": [],
+      "description": "Customized New Year's gift for podcasters from the podcast app \"Xiaoyuzhou\". We are witnessing the encounter of voices, and we hope that the inspiration and energy bursting out from the podcast will accompany the creation of the podcast all along.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1631,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1365,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-2.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1491,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-3.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1365,
+          "height": 2048,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-4.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1365,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-5.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1964,
+          "height": 2048,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-6.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 2048,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-7.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2048,
+          "height": 1365,
+          "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-8.jpg"
+        }
+      ],
+      "type": "project",
+      "title": "Xiaoyuzhou Podcast App 2023 New Year Gift",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "kyzAO1zSuqVteam7WbFJ",
+      "year": "2023",
+      "heading": "“Groundhog Day” Social App Concept at Zhuiguang",
+      "url": null,
+      "collaborators": [],
+      "description": "Trying to make an app where friends share photos based on the same topic every day. This is one of the concepts.\n- Spotlight, select the very spot you want to comment in your friend's photo.\n- Multiplayer, you can see an avatar in the lower right corner that reflects the browsing location and operation of a specific user.\n- IM Like Interface, all posts and comments listed like in one group chat.\n- App Theme Color, main interface  color will change every day based on the emoji and topic we choose.\n\nWe did not adopt this concept and used a new ’grid view‘ to create the app.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 3212,
+          "height": 2210,
+          "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "video",
+          "width": 2138,
+          "height": 2118,
+          "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-2.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1080,
+          "height": 1920,
+          "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-3.mp4"
+        }
+      ],
+      "type": "project",
+      "title": "“Groundhog Day” Social App Concept",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "HZVe71MbIuNhhWbBBygl",
+      "year": "2022",
+      "heading": "Xiaoyuzhou on Li Auto IVI at Zhuiguang",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 4302,
+          "height": 2273,
+          "url": "/content/media/Xiaoyuzhou-on-Li-Auto-IVI-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "image",
+          "width": 4302,
+          "height": 2273,
+          "url": "/content/media/Xiaoyuzhou-on-Li-Auto-IVI-at-Zhuiguang-2.png"
+        }
+      ],
+      "type": "project",
+      "title": "Xiaoyuzhou on Li Auto IVI",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "vxPyeGJzor8GVNOD7e9a",
+      "year": "2022",
+      "heading": "Podcast Special Event Mobile Web Design at Zhuiguang",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1980,
+          "height": 2025,
+          "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1980,
+          "height": 2025,
+          "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-2.png"
+        },
+        {
+          "type": "image",
+          "width": 1980,
+          "height": 2025,
+          "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-3.png"
+        },
+        {
+          "type": "image",
+          "width": 1428,
+          "height": 1013,
+          "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-4.png"
+        }
+      ],
+      "type": "project",
+      "title": "Podcast Special Event Mobile Web Design",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "MlemmBr1lagfVAykX7xF",
+      "year": "2022",
+      "heading": "Podcast Namecard at Zhuiguang",
+      "url": "http://xyzfm.link",
+      "collaborators": [],
+      "description": "An online service that provides podcasters with customized domain names (domain.podcast.xyz) and landing pages, which display personalized information about their podcasts and links to all available listening platforms.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1243,
+          "height": 784,
+          "url": "/content/media/Podcast-Namecard-at-Zhuiguang-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1535,
+          "height": 931,
+          "url": "/content/media/Podcast-Namecard-at-Zhuiguang-2.png"
+        }
+      ],
+      "type": "project",
+      "title": "Podcast Namecard",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "RvNywRwZRT3pk2USZl5w",
+      "year": "2022",
+      "heading": "2020-2022 Podcast Annual Report Xiaoyuzhou at Zhuiguang",
+      "url": "https://panpan.works/Annual-Report",
+      "collaborators": [],
+      "description": "Click the link above to read full case study.",
+      "attachments": [
+        {
+          "type": "video",
+          "width": 1280,
+          "height": 720,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-1.mp4"
+        },
+        {
+          "type": "video",
+          "width": 640,
+          "height": 360,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-2.mp4"
+        },
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-3.png"
+        },
+        {
+          "type": "image",
+          "width": 1125,
+          "height": 2037,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-4.png"
+        },
+        {
+          "type": "image",
+          "width": 1125,
+          "height": 2169,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-5.png"
+        },
+        {
+          "type": "image",
+          "width": 2000,
+          "height": 976,
+          "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-6.png"
+        }
+      ],
+      "type": "project",
+      "title": "2020-2022 Podcast Annual Report Xiaoyuzhou",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "tag4Tqzb1BNP2X8IHUBw",
+      "year": "2021",
+      "heading": "Hedwig - Blog & Newsletter",
+      "url": "http://hedwig.pub",
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1600,
+          "height": 1200,
+          "url": "/content/media/Hedwig-Blog-and-Newsletter-1.png"
+        },
+        {
+          "type": "image",
+          "width": 2922,
+          "height": 1782,
+          "url": "/content/media/Hedwig-Blog-and-Newsletter-2.png"
+        }
+      ],
+      "type": "project",
+      "title": "Hedwig - Blog & Newsletter",
+      "company": null
+    },
+    {
+      "id": "co34yFL0aEOv0JRuKZwX",
+      "year": "2021",
+      "heading": "“Cosmic Echo” Podcaster Listeners Event at Zhuiguang",
+      "url": null,
+      "collaborators": [],
+      "description": "Chinese biggest Podcast Festival in 2021, Brand Identity, Stage and Environment Design.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-2.jpg"
+        },
+        {
+          "type": "video",
+          "width": 1296,
+          "height": 728,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-3.mp4"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-4.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-5.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-6.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1600,
+          "height": 1065,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-7.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-8.jpg"
+        },
+        {
+          "type": "image",
+          "width": 3200,
+          "height": 2133,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-9.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-10.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1776,
+          "height": 1184,
+          "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-11.jpg"
+        }
+      ],
+      "type": "project",
+      "title": "“Cosmic Echo” Podcaster Listeners Event",
+      "company": "Zhuiguang"
+    },
+    {
+      "id": "CXeUy6yAa5rNPWS19isl",
+      "year": "2019",
+      "heading": "JIKE Topic Page Plugin Design",
+      "url": null,
+      "collaborators": [],
+      "description": "JIKE App have set up a web-based widget area at the top of the topic page, where developers can provide corresponding widgets based on the topic. In some topics, we also designed some plugins officially. My personal favorite was the one shown the progress of the year, we set up an easter egg at the end of the year.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 3762,
+          "height": 1944,
+          "url": "/content/media/JIKE-Topic-Page-Plugin-Design-1.png"
+        },
+        {
+          "type": "image",
+          "width": 3762,
+          "height": 1944,
+          "url": "/content/media/JIKE-Topic-Page-Plugin-Design-2.png"
+        },
+        {
+          "type": "image",
+          "width": 3762,
+          "height": 1944,
+          "url": "/content/media/JIKE-Topic-Page-Plugin-Design-3.png"
+        },
+        {
+          "type": "image",
+          "width": 3762,
+          "height": 1944,
+          "url": "/content/media/JIKE-Topic-Page-Plugin-Design-4.png"
+        },
+        {
+          "type": "video",
+          "width": 886,
+          "height": 1920,
+          "url": "/content/media/JIKE-Topic-Page-Plugin-Design-5.mp4"
+        }
+      ],
+      "type": "project",
+      "title": "JIKE Topic Page Plugin Design",
+      "company": null
+    },
+    {
+      "id": "eZxoA2PaPKEt54k6NdRi",
+      "year": "2019",
+      "heading": "“Circuit”, A Social Experiment at Jike",
+      "url": null,
+      "collaborators": [],
+      "description": "In this experimental project, a user writes a message to the ‘universe’ and receives another message from it. All interactions are based on the gyroscope, and users need to control a dot representing themselves to follow the footsteps of the stranger. The user must immediately decide which message to keep in the ‘universe’ while the other is deleted permanently. Each day, we release the most retained message and its transmission user chain.",
+      "attachments": [
+        {
+          "type": "video",
+          "width": 480,
+          "height": 480,
+          "url": "/content/media/Circuit-A-Social-Experiment-at-Jike-1.mp4"
+        },
+        {
+          "type": "video",
+          "width": 886,
+          "height": 1920,
+          "url": "/content/media/Circuit-A-Social-Experiment-at-Jike-2.mp4"
+        }
+      ],
+      "type": "project",
+      "title": "“Circuit”, A Social Experiment",
+      "company": "Jike"
+    },
+    {
+      "id": "hMXgA61dSUp3cntUj9H3",
+      "year": "2018",
+      "heading": "JIKE App at iftech",
+      "url": "https://www.okjike.com",
+      "collaborators": [],
+      "description": "Making Wave Social App for Chinese PMs/Developers/Designers etc.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 497,
+          "height": 883,
+          "url": "/content/media/JIKE-App-at-iftech-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 497,
+          "height": 883,
+          "url": "/content/media/JIKE-App-at-iftech-2.jpg"
+        },
+        {
+          "type": "image",
+          "width": 497,
+          "height": 883,
+          "url": "/content/media/JIKE-App-at-iftech-3.jpg"
+        },
+        {
+          "type": "image",
+          "width": 497,
+          "height": 883,
+          "url": "/content/media/JIKE-App-at-iftech-4.jpg"
+        },
+        {
+          "type": "image",
+          "width": 497,
+          "height": 883,
+          "url": "/content/media/JIKE-App-at-iftech-5.jpg"
+        }
+      ],
+      "type": "project",
+      "title": "JIKE App",
+      "company": "iftech"
+    }
+  ],
+  "sideProjects": [
+    {
+      "id": "SbzuXDfKtX1VYNHbGayZ",
+      "year": "Ongoing",
+      "heading": "Lockpack - Personalized Lockscreen Theme Pack (WIP)",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 927,
+          "height": 1272,
+          "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1416,
+          "height": 1272,
+          "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-2.png"
+        },
+        {
+          "type": "image",
+          "width": 2355,
+          "height": 1272,
+          "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-3.png"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Lockpack - Personalized Lockscreen Theme Pack (WIP)",
+      "company": null
+    },
+    {
+      "id": "UzmakZ4Hue2Ngz3YBqjL",
+      "year": "Ongoing",
+      "heading": "Animal Scope App Design (WIP)",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "sideProject",
+      "title": "Animal Scope App Design (WIP)",
+      "company": null
+    },
+    {
+      "id": "OjNa9qSNmBiNUUadZ9KR",
+      "year": "2022",
+      "heading": "Endless Void",
+      "url": null,
+      "collaborators": [],
+      "description": "Created during the endless two-month COVID-19 home quarantine policy time. These renders depict this grim reality in a horror movie style, showing how the COVID test kits become a source of fear and anxiety and reflects the psychological impact of the pandemic.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1229,
+          "height": 1229,
+          "url": "/content/media/Endless-Void-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1280,
+          "height": 1280,
+          "url": "/content/media/Endless-Void-2.png"
+        },
+        {
+          "type": "image",
+          "width": 1280,
+          "height": 1280,
+          "url": "/content/media/Endless-Void-3.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1280,
+          "height": 1280,
+          "url": "/content/media/Endless-Void-4.jpg"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Endless Void",
+      "company": null
+    },
+    {
+      "id": "mYWrhZEcovRBAPurBERh",
+      "year": "2022",
+      "heading": "Gliiiitch - Make Gif Your Widgets (WIP)",
+      "url": null,
+      "collaborators": [],
+      "description": "Testing via testflight at present.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1839,
+          "height": 1174,
+          "url": "/content/media/Gliiiitch-Make-Gif-Your-Widgets-WIP-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1839,
+          "height": 1174,
+          "url": "/content/media/Gliiiitch-Make-Gif-Your-Widgets-WIP-2.png"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Gliiiitch - Make Gif Your Widgets (WIP)",
+      "company": null
+    },
+    {
+      "id": "fWoFtAaFLo4HWbhyBIGk",
+      "year": "2022",
+      "heading": "Trivia Lab Landing Page",
+      "url": "https://www.trivia-labs.com",
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "video",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/Trivia-Lab-Landing-Page.mp4"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Trivia Lab Landing Page",
+      "company": null
+    },
+    {
+      "id": "SYMOYZp8FJiENUIRY1Jo",
+      "year": "2022",
+      "heading": "Lightmeter 35 App Icon Design",
+      "url": "https://apps.apple.com/us/app/lightmeter35/id1522046585?l=zh",
+      "collaborators": [],
+      "description": null,
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1200,
+          "height": 900,
+          "url": "/content/media/Lightmeter-35-App-Icon-Design.png"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Lightmeter 35 App Icon Design",
+      "company": null
+    },
+    {
+      "id": "n9xUeHimkwx7RNGC37vr",
+      "year": "2021",
+      "heading": "Podcast Motion",
+      "url": "https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/33121104336269755454903274213699390183401938497853003897678363350305284816946",
+      "collaborators": [],
+      "description": "A NFT Project that creates motion inspired by sensational podcast covers.",
+      "attachments": [
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-1.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-2.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-3.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-4.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-5.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-6.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1000,
+          "height": 1000,
+          "url": "/content/media/Podcast-Motion-7.mp4"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Podcast Motion",
+      "company": null
+    },
+    {
+      "id": "GJdEPt4DAAUOauJgADOq",
+      "year": "2019",
+      "heading": "Multiple Phones Fireworks/Danmaku Simulator at JIKE App",
+      "url": null,
+      "collaborators": [],
+      "description": "After placing the phones side by side, text can cross the devices, simulating the effect of Danmaku. During Lunar New Year, placing the phones vertically can create the effect of firecrackers.  This has become a must-do activity that 'jike app' users meet.",
+      "attachments": [
+        {
+          "type": "video",
+          "width": 1024,
+          "height": 576,
+          "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-1.mp4"
+        },
+        {
+          "type": "video",
+          "width": 1344,
+          "height": 756,
+          "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-2.mp4"
+        },
+        {
+          "type": "video",
+          "width": 960,
+          "height": 768,
+          "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-3.mov"
+        },
+        {
+          "type": "video",
+          "width": 653,
+          "height": 368,
+          "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-4.mov"
+        },
+        {
+          "type": "video",
+          "width": 480,
+          "height": 272,
+          "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-5.mp4"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Multiple Phones Fireworks/Danmaku Simulator",
+      "company": "JIKE App"
+    },
+    {
+      "id": "PaW2SmhtqPXS6rgCK9Ln",
+      "year": "2019",
+      "heading": "Blood Smear Analysis Software UX/UX Design at Ruijin Hospital",
+      "url": null,
+      "collaborators": [],
+      "description": "Automatically detect smears and perform cell classification and counting when connected to a specific scanner.",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2124,
+          "height": 1634,
+          "url": "/content/media/Blood-Smear-Analysis-Software-UXUX-Design-at-Ruijin-Hospital-1.png"
+        },
+        {
+          "type": "image",
+          "width": 2124,
+          "height": 1634,
+          "url": "/content/media/Blood-Smear-Analysis-Software-UXUX-Design-at-Ruijin-Hospital-2.png"
+        }
+      ],
+      "type": "sideProject",
+      "title": "Blood Smear Analysis Software UX/UX Design",
+      "company": "Ruijin Hospital"
+    }
+  ],
+  "exhibitions": [],
+  "talks": [
+    {
+      "id": "B5TP21Vc1euseeXjjQIt",
+      "year": "2022",
+      "heading": "Figma Evangelist",
+      "url": null,
+      "collaborators": [],
+      "description": "Held a course for colleagues on how to use Figma, shared design experience and knowledge on FoF Events in Shanghai.",
+      "attachments": [],
+      "type": "talk",
+      "title": "Figma Evangelist",
+      "event": null,
+      "location": null
+    }
+  ],
+  "writing": [],
+  "awards": [],
+  "features": [],
+  "workExperience": [
+    {
+      "id": "anh1rWSJ7LveMCiBh6r9",
+      "year": "2021 — Now",
+      "heading": "Design Lead at Zhuiguang",
+      "url": "http://xiaoyuzhoufm.com",
+      "collaborators": [],
+      "description": "Lead the Design of Xiaoyuzhou Podcast App and other products.",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Design Lead",
+      "company": "Zhuiguang",
+      "location": "Shanghai, China"
+    },
+    {
+      "id": "UzYan3jzuEFZQYx5T3u0",
+      "year": "2019 — 2021",
+      "heading": "Designer at iftech",
+      "url": "http://iftech.io",
+      "collaborators": [],
+      "description": "Interface/Motion/Graphic/Events Design",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "Designer",
+      "company": "iftech",
+      "location": "Shanghai, China"
+    }
+  ],
+  "volunteering": [],
+  "education": [],
+  "certifications": [],
+  "contact": [
+    {
+      "id": "z8SXci4bAWAY6I1fJyNw",
+      "platform": "Twitter",
+      "handle": "pan_cao",
+      "url": "https://twitter.com/pan_cao"
+    },
+    {
+      "id": "qTcIYz3ZW2ZblbIH1FTk",
+      "platform": "Instagram",
+      "handle": "pan_cao",
+      "url": "https://instagram.com/pan_cao"
+    },
+    {
+      "id": "HbDqYmo8D0HV3A4PZF4S",
+      "platform": "Figma",
+      "handle": "pan",
+      "url": "https://figma.com/@pan"
+    },
+    {
+      "id": "SNLzHSe0CC68nL8Vv3mg",
+      "platform": "Email",
+      "handle": "pan_cao@outlook.com",
+      "url": "mailto:pan_cao@outlook.com"
+    },
+    {
+      "id": "PYvFunG5HuC4uCVUYW6D",
+      "platform": "Dribbble",
+      "handle": "pancao",
+      "url": "https://dribbble.com/pancao"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Projects",
+      "items": [
+        {
+          "id": "KMOLtzPnUXwMHEPXfdtu",
+          "year": "Ongoing",
+          "heading": "Podcast Player iOS Widgets at XYZ",
+          "url": "https://apps.apple.com/us/app/%E5%B0%8F%E5%AE%87%E5%AE%99-%E4%B8%80%E8%B5%B7%E5%90%AC%E6%92%AD%E5%AE%A2/id1488894313?l=zh-Hans-CN",
+          "collaborators": [],
+          "description": "Two Interactive Widgets.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1587,
+              "height": 2268,
+              "url": "/content/media/Podcast-Player-iOS-Widgets-at-XYZ-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1587,
+              "height": 2268,
+              "url": "/content/media/Podcast-Player-iOS-Widgets-at-XYZ-2.png"
+            }
+          ],
+          "type": "project",
+          "title": "Podcast Player iOS Widgets",
+          "company": "XYZ"
+        },
+        {
+          "id": "PysCF6bOPHj8317NsnRw",
+          "year": "Ongoing",
+          "heading": "Xiaoyuzhou Podcast App at Zhuiguang",
+          "url": "http://xiaoyuzhoufm.com",
+          "collaborators": [],
+          "description": "Top Podcast App designed for Chinese podcasts and listeners.",
+          "attachments": [
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-1.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-2.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-3.mp4"
+            },
+            {
+              "type": "image",
+              "width": 3060,
+              "height": 2162,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-4.png"
+            },
+            {
+              "type": "image",
+              "width": 4026,
+              "height": 2162,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-5.png"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-6.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-7.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-8.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1080,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-9.mp4"
+            },
+            {
+              "type": "image",
+              "width": 1770,
+              "height": 2162,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-10.png"
+            },
+            {
+              "type": "image",
+              "width": 3060,
+              "height": 2162,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-11.png"
+            },
+            {
+              "type": "image",
+              "width": 2958,
+              "height": 2164,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-at-Zhuiguang-12.png"
+            }
+          ],
+          "type": "project",
+          "title": "Xiaoyuzhou Podcast App",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "gGJqQxpxvKMaPO7yX5Ks",
+          "year": "Ongoing",
+          "heading": "Podcaster Platform at Zhuiguang",
+          "url": "http://podcaster.xiaoyuzhoufm.com",
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-2.png"
+            },
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-3.png"
+            },
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-4.png"
+            },
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-5.png"
+            },
+            {
+              "type": "image",
+              "width": 2861,
+              "height": 1810,
+              "url": "/content/media/Podcaster-Platform-at-Zhuiguang-6.png"
+            }
+          ],
+          "type": "project",
+          "title": "Podcaster Platform",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "PDOV889jDlzuZM5VEM4d",
+          "year": "Ongoing",
+          "heading": "Podcast Studio at Zhuiguang",
+          "url": "http://studio.xiaoyuzhoufm.com",
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2567,
+              "height": 1565,
+              "url": "/content/media/Podcast-Studio-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "image",
+              "width": 2567,
+              "height": 1565,
+              "url": "/content/media/Podcast-Studio-at-Zhuiguang-2.png"
+            },
+            {
+              "type": "image",
+              "width": 2567,
+              "height": 1565,
+              "url": "/content/media/Podcast-Studio-at-Zhuiguang-3.png"
+            },
+            {
+              "type": "image",
+              "width": 2567,
+              "height": 1565,
+              "url": "/content/media/Podcast-Studio-at-Zhuiguang-4.png"
+            }
+          ],
+          "type": "project",
+          "title": "Podcast Studio",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "Yv3WTNjczY7KlwBBu4Xa",
+          "year": "2023",
+          "heading": "Xiaoyuzhou Podcast App 2023 New Year Gift at Zhuiguang",
+          "url": "https://www.behance.net/gallery/160656787/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift?tracking_source=search_projects%7Cxiaoyuzhou",
+          "collaborators": [],
+          "description": "Customized New Year's gift for podcasters from the podcast app \"Xiaoyuzhou\". We are witnessing the encounter of voices, and we hope that the inspiration and energy bursting out from the podcast will accompany the creation of the podcast all along.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1631,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1365,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-2.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1491,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-3.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1365,
+              "height": 2048,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-4.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1365,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-5.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1964,
+              "height": 2048,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-6.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 2048,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-7.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2048,
+              "height": 1365,
+              "url": "/content/media/Xiaoyuzhou-Podcast-App-2023-New-Year-Gift-at-Zhuiguang-8.jpg"
+            }
+          ],
+          "type": "project",
+          "title": "Xiaoyuzhou Podcast App 2023 New Year Gift",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "kyzAO1zSuqVteam7WbFJ",
+          "year": "2023",
+          "heading": "“Groundhog Day” Social App Concept at Zhuiguang",
+          "url": null,
+          "collaborators": [],
+          "description": "Trying to make an app where friends share photos based on the same topic every day. This is one of the concepts.\n- Spotlight, select the very spot you want to comment in your friend's photo.\n- Multiplayer, you can see an avatar in the lower right corner that reflects the browsing location and operation of a specific user.\n- IM Like Interface, all posts and comments listed like in one group chat.\n- App Theme Color, main interface  color will change every day based on the emoji and topic we choose.\n\nWe did not adopt this concept and used a new ’grid view‘ to create the app.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 3212,
+              "height": 2210,
+              "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "video",
+              "width": 2138,
+              "height": 2118,
+              "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-2.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1080,
+              "height": 1920,
+              "url": "/content/media/Groundhog-Day-Social-App-Concept-at-Zhuiguang-3.mp4"
+            }
+          ],
+          "type": "project",
+          "title": "“Groundhog Day” Social App Concept",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "HZVe71MbIuNhhWbBBygl",
+          "year": "2022",
+          "heading": "Xiaoyuzhou on Li Auto IVI at Zhuiguang",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 4302,
+              "height": 2273,
+              "url": "/content/media/Xiaoyuzhou-on-Li-Auto-IVI-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "image",
+              "width": 4302,
+              "height": 2273,
+              "url": "/content/media/Xiaoyuzhou-on-Li-Auto-IVI-at-Zhuiguang-2.png"
+            }
+          ],
+          "type": "project",
+          "title": "Xiaoyuzhou on Li Auto IVI",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "vxPyeGJzor8GVNOD7e9a",
+          "year": "2022",
+          "heading": "Podcast Special Event Mobile Web Design at Zhuiguang",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1980,
+              "height": 2025,
+              "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1980,
+              "height": 2025,
+              "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-2.png"
+            },
+            {
+              "type": "image",
+              "width": 1980,
+              "height": 2025,
+              "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-3.png"
+            },
+            {
+              "type": "image",
+              "width": 1428,
+              "height": 1013,
+              "url": "/content/media/Podcast-Special-Event-Mobile-Web-Design-at-Zhuiguang-4.png"
+            }
+          ],
+          "type": "project",
+          "title": "Podcast Special Event Mobile Web Design",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "MlemmBr1lagfVAykX7xF",
+          "year": "2022",
+          "heading": "Podcast Namecard at Zhuiguang",
+          "url": "http://xyzfm.link",
+          "collaborators": [],
+          "description": "An online service that provides podcasters with customized domain names (domain.podcast.xyz) and landing pages, which display personalized information about their podcasts and links to all available listening platforms.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1243,
+              "height": 784,
+              "url": "/content/media/Podcast-Namecard-at-Zhuiguang-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1535,
+              "height": 931,
+              "url": "/content/media/Podcast-Namecard-at-Zhuiguang-2.png"
+            }
+          ],
+          "type": "project",
+          "title": "Podcast Namecard",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "RvNywRwZRT3pk2USZl5w",
+          "year": "2022",
+          "heading": "2020-2022 Podcast Annual Report Xiaoyuzhou at Zhuiguang",
+          "url": "https://panpan.works/Annual-Report",
+          "collaborators": [],
+          "description": "Click the link above to read full case study.",
+          "attachments": [
+            {
+              "type": "video",
+              "width": 1280,
+              "height": 720,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-1.mp4"
+            },
+            {
+              "type": "video",
+              "width": 640,
+              "height": 360,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-2.mp4"
+            },
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-3.png"
+            },
+            {
+              "type": "image",
+              "width": 1125,
+              "height": 2037,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-4.png"
+            },
+            {
+              "type": "image",
+              "width": 1125,
+              "height": 2169,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-5.png"
+            },
+            {
+              "type": "image",
+              "width": 2000,
+              "height": 976,
+              "url": "/content/media/2020-2022-Podcast-Annual-Report-Xiaoyuzhou-at-Zhuiguang-6.png"
+            }
+          ],
+          "type": "project",
+          "title": "2020-2022 Podcast Annual Report Xiaoyuzhou",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "tag4Tqzb1BNP2X8IHUBw",
+          "year": "2021",
+          "heading": "Hedwig - Blog & Newsletter",
+          "url": "http://hedwig.pub",
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1600,
+              "height": 1200,
+              "url": "/content/media/Hedwig-Blog-and-Newsletter-1.png"
+            },
+            {
+              "type": "image",
+              "width": 2922,
+              "height": 1782,
+              "url": "/content/media/Hedwig-Blog-and-Newsletter-2.png"
+            }
+          ],
+          "type": "project",
+          "title": "Hedwig - Blog & Newsletter",
+          "company": null
+        },
+        {
+          "id": "co34yFL0aEOv0JRuKZwX",
+          "year": "2021",
+          "heading": "“Cosmic Echo” Podcaster Listeners Event at Zhuiguang",
+          "url": null,
+          "collaborators": [],
+          "description": "Chinese biggest Podcast Festival in 2021, Brand Identity, Stage and Environment Design.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-2.jpg"
+            },
+            {
+              "type": "video",
+              "width": 1296,
+              "height": 728,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-3.mp4"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-4.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-5.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-6.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1600,
+              "height": 1065,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-7.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-8.jpg"
+            },
+            {
+              "type": "image",
+              "width": 3200,
+              "height": 2133,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-9.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-10.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1776,
+              "height": 1184,
+              "url": "/content/media/Cosmic-Echo-Podcaster-Listeners-Event-at-Zhuiguang-11.jpg"
+            }
+          ],
+          "type": "project",
+          "title": "“Cosmic Echo” Podcaster Listeners Event",
+          "company": "Zhuiguang"
+        },
+        {
+          "id": "CXeUy6yAa5rNPWS19isl",
+          "year": "2019",
+          "heading": "JIKE Topic Page Plugin Design",
+          "url": null,
+          "collaborators": [],
+          "description": "JIKE App have set up a web-based widget area at the top of the topic page, where developers can provide corresponding widgets based on the topic. In some topics, we also designed some plugins officially. My personal favorite was the one shown the progress of the year, we set up an easter egg at the end of the year.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 3762,
+              "height": 1944,
+              "url": "/content/media/JIKE-Topic-Page-Plugin-Design-1.png"
+            },
+            {
+              "type": "image",
+              "width": 3762,
+              "height": 1944,
+              "url": "/content/media/JIKE-Topic-Page-Plugin-Design-2.png"
+            },
+            {
+              "type": "image",
+              "width": 3762,
+              "height": 1944,
+              "url": "/content/media/JIKE-Topic-Page-Plugin-Design-3.png"
+            },
+            {
+              "type": "image",
+              "width": 3762,
+              "height": 1944,
+              "url": "/content/media/JIKE-Topic-Page-Plugin-Design-4.png"
+            },
+            {
+              "type": "video",
+              "width": 886,
+              "height": 1920,
+              "url": "/content/media/JIKE-Topic-Page-Plugin-Design-5.mp4"
+            }
+          ],
+          "type": "project",
+          "title": "JIKE Topic Page Plugin Design",
+          "company": null
+        },
+        {
+          "id": "eZxoA2PaPKEt54k6NdRi",
+          "year": "2019",
+          "heading": "“Circuit”, A Social Experiment at Jike",
+          "url": null,
+          "collaborators": [],
+          "description": "In this experimental project, a user writes a message to the ‘universe’ and receives another message from it. All interactions are based on the gyroscope, and users need to control a dot representing themselves to follow the footsteps of the stranger. The user must immediately decide which message to keep in the ‘universe’ while the other is deleted permanently. Each day, we release the most retained message and its transmission user chain.",
+          "attachments": [
+            {
+              "type": "video",
+              "width": 480,
+              "height": 480,
+              "url": "/content/media/Circuit-A-Social-Experiment-at-Jike-1.mp4"
+            },
+            {
+              "type": "video",
+              "width": 886,
+              "height": 1920,
+              "url": "/content/media/Circuit-A-Social-Experiment-at-Jike-2.mp4"
+            }
+          ],
+          "type": "project",
+          "title": "“Circuit”, A Social Experiment",
+          "company": "Jike"
+        },
+        {
+          "id": "hMXgA61dSUp3cntUj9H3",
+          "year": "2018",
+          "heading": "JIKE App at iftech",
+          "url": "https://www.okjike.com",
+          "collaborators": [],
+          "description": "Making Wave Social App for Chinese PMs/Developers/Designers etc.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 497,
+              "height": 883,
+              "url": "/content/media/JIKE-App-at-iftech-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 497,
+              "height": 883,
+              "url": "/content/media/JIKE-App-at-iftech-2.jpg"
+            },
+            {
+              "type": "image",
+              "width": 497,
+              "height": 883,
+              "url": "/content/media/JIKE-App-at-iftech-3.jpg"
+            },
+            {
+              "type": "image",
+              "width": 497,
+              "height": 883,
+              "url": "/content/media/JIKE-App-at-iftech-4.jpg"
+            },
+            {
+              "type": "image",
+              "width": 497,
+              "height": 883,
+              "url": "/content/media/JIKE-App-at-iftech-5.jpg"
+            }
+          ],
+          "type": "project",
+          "title": "JIKE App",
+          "company": "iftech"
+        }
+      ]
+    },
+    {
+      "name": "Side Projects",
+      "items": [
+        {
+          "id": "SbzuXDfKtX1VYNHbGayZ",
+          "year": "Ongoing",
+          "heading": "Lockpack - Personalized Lockscreen Theme Pack (WIP)",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 927,
+              "height": 1272,
+              "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1416,
+              "height": 1272,
+              "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-2.png"
+            },
+            {
+              "type": "image",
+              "width": 2355,
+              "height": 1272,
+              "url": "/content/media/Lockpack-Personalized-Lockscreen-Theme-Pack-WIP-3.png"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Lockpack - Personalized Lockscreen Theme Pack (WIP)",
+          "company": null
+        },
+        {
+          "id": "UzmakZ4Hue2Ngz3YBqjL",
+          "year": "Ongoing",
+          "heading": "Animal Scope App Design (WIP)",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "sideProject",
+          "title": "Animal Scope App Design (WIP)",
+          "company": null
+        },
+        {
+          "id": "OjNa9qSNmBiNUUadZ9KR",
+          "year": "2022",
+          "heading": "Endless Void",
+          "url": null,
+          "collaborators": [],
+          "description": "Created during the endless two-month COVID-19 home quarantine policy time. These renders depict this grim reality in a horror movie style, showing how the COVID test kits become a source of fear and anxiety and reflects the psychological impact of the pandemic.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1229,
+              "height": 1229,
+              "url": "/content/media/Endless-Void-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1280,
+              "height": 1280,
+              "url": "/content/media/Endless-Void-2.png"
+            },
+            {
+              "type": "image",
+              "width": 1280,
+              "height": 1280,
+              "url": "/content/media/Endless-Void-3.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1280,
+              "height": 1280,
+              "url": "/content/media/Endless-Void-4.jpg"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Endless Void",
+          "company": null
+        },
+        {
+          "id": "mYWrhZEcovRBAPurBERh",
+          "year": "2022",
+          "heading": "Gliiiitch - Make Gif Your Widgets (WIP)",
+          "url": null,
+          "collaborators": [],
+          "description": "Testing via testflight at present.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1839,
+              "height": 1174,
+              "url": "/content/media/Gliiiitch-Make-Gif-Your-Widgets-WIP-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1839,
+              "height": 1174,
+              "url": "/content/media/Gliiiitch-Make-Gif-Your-Widgets-WIP-2.png"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Gliiiitch - Make Gif Your Widgets (WIP)",
+          "company": null
+        },
+        {
+          "id": "fWoFtAaFLo4HWbhyBIGk",
+          "year": "2022",
+          "heading": "Trivia Lab Landing Page",
+          "url": "https://www.trivia-labs.com",
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "video",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/Trivia-Lab-Landing-Page.mp4"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Trivia Lab Landing Page",
+          "company": null
+        },
+        {
+          "id": "SYMOYZp8FJiENUIRY1Jo",
+          "year": "2022",
+          "heading": "Lightmeter 35 App Icon Design",
+          "url": "https://apps.apple.com/us/app/lightmeter35/id1522046585?l=zh",
+          "collaborators": [],
+          "description": null,
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1200,
+              "height": 900,
+              "url": "/content/media/Lightmeter-35-App-Icon-Design.png"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Lightmeter 35 App Icon Design",
+          "company": null
+        },
+        {
+          "id": "n9xUeHimkwx7RNGC37vr",
+          "year": "2021",
+          "heading": "Podcast Motion",
+          "url": "https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/33121104336269755454903274213699390183401938497853003897678363350305284816946",
+          "collaborators": [],
+          "description": "A NFT Project that creates motion inspired by sensational podcast covers.",
+          "attachments": [
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-1.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-2.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-3.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-4.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-5.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-6.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1000,
+              "height": 1000,
+              "url": "/content/media/Podcast-Motion-7.mp4"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Podcast Motion",
+          "company": null
+        },
+        {
+          "id": "GJdEPt4DAAUOauJgADOq",
+          "year": "2019",
+          "heading": "Multiple Phones Fireworks/Danmaku Simulator at JIKE App",
+          "url": null,
+          "collaborators": [],
+          "description": "After placing the phones side by side, text can cross the devices, simulating the effect of Danmaku. During Lunar New Year, placing the phones vertically can create the effect of firecrackers.  This has become a must-do activity that 'jike app' users meet.",
+          "attachments": [
+            {
+              "type": "video",
+              "width": 1024,
+              "height": 576,
+              "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-1.mp4"
+            },
+            {
+              "type": "video",
+              "width": 1344,
+              "height": 756,
+              "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-2.mp4"
+            },
+            {
+              "type": "video",
+              "width": 960,
+              "height": 768,
+              "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-3.mov"
+            },
+            {
+              "type": "video",
+              "width": 653,
+              "height": 368,
+              "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-4.mov"
+            },
+            {
+              "type": "video",
+              "width": 480,
+              "height": 272,
+              "url": "/content/media/Multiple-Phones-FireworksDanmaku-Simulator-at-JIKE-App-5.mp4"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Multiple Phones Fireworks/Danmaku Simulator",
+          "company": "JIKE App"
+        },
+        {
+          "id": "PaW2SmhtqPXS6rgCK9Ln",
+          "year": "2019",
+          "heading": "Blood Smear Analysis Software UX/UX Design at Ruijin Hospital",
+          "url": null,
+          "collaborators": [],
+          "description": "Automatically detect smears and perform cell classification and counting when connected to a specific scanner.",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2124,
+              "height": 1634,
+              "url": "/content/media/Blood-Smear-Analysis-Software-UXUX-Design-at-Ruijin-Hospital-1.png"
+            },
+            {
+              "type": "image",
+              "width": 2124,
+              "height": 1634,
+              "url": "/content/media/Blood-Smear-Analysis-Software-UXUX-Design-at-Ruijin-Hospital-2.png"
+            }
+          ],
+          "type": "sideProject",
+          "title": "Blood Smear Analysis Software UX/UX Design",
+          "company": "Ruijin Hospital"
+        }
+      ]
+    },
+    {
+      "name": "Speaking",
+      "items": [
+        {
+          "id": "B5TP21Vc1euseeXjjQIt",
+          "year": "2022",
+          "heading": "Figma Evangelist",
+          "url": null,
+          "collaborators": [],
+          "description": "Held a course for colleagues on how to use Figma, shared design experience and knowledge on FoF Events in Shanghai.",
+          "attachments": [],
+          "type": "talk",
+          "title": "Figma Evangelist",
+          "event": null,
+          "location": null
+        }
+      ]
+    },
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "anh1rWSJ7LveMCiBh6r9",
+          "year": "2021 — Now",
+          "heading": "Design Lead at Zhuiguang",
+          "url": "http://xiaoyuzhoufm.com",
+          "collaborators": [],
+          "description": "Lead the Design of Xiaoyuzhou Podcast App and other products.",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Design Lead",
+          "company": "Zhuiguang",
+          "location": "Shanghai, China"
+        },
+        {
+          "id": "UzYan3jzuEFZQYx5T3u0",
+          "year": "2019 — 2021",
+          "heading": "Designer at iftech",
+          "url": "http://iftech.io",
+          "collaborators": [],
+          "description": "Interface/Motion/Graphic/Events Design",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "Designer",
+          "company": "iftech",
+          "location": "Shanghai, China"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "z8SXci4bAWAY6I1fJyNw",
+          "platform": "Twitter",
+          "handle": "pan_cao",
+          "url": "https://twitter.com/pan_cao"
+        },
+        {
+          "id": "qTcIYz3ZW2ZblbIH1FTk",
+          "platform": "Instagram",
+          "handle": "pan_cao",
+          "url": "https://instagram.com/pan_cao"
+        },
+        {
+          "id": "HbDqYmo8D0HV3A4PZF4S",
+          "platform": "Figma",
+          "handle": "pan",
+          "url": "https://figma.com/@pan"
+        },
+        {
+          "id": "SNLzHSe0CC68nL8Vv3mg",
+          "platform": "Email",
+          "handle": "pan_cao@outlook.com",
+          "url": "mailto:pan_cao@outlook.com"
+        },
+        {
+          "id": "PYvFunG5HuC4uCVUYW6D",
+          "platform": "Dribbble",
+          "handle": "pancao",
+          "url": "https://dribbble.com/pancao"
+        }
+      ]
+    }
+  ]
+}
