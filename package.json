@@ -11,7 +11,7 @@
   "dependencies": {
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "next": "15.1.0",
+    "next": "15.1.11",
     "@fontsource-variable/inter": "latest",
     "framer-motion": "11.11.10",
     "react-scrollbooster": "0.1.2",
